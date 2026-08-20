@@ -1,0 +1,6 @@
+# Chrome "Pack extension" output. The .pem is the private signing key.
+*.pem
+*.crx
+
+# Superseded build artifacts
+pod-item-links-0.2.1.*
